@@ -237,7 +237,3 @@ rental-system/
 - [ ] "Forgot password" recovery flow
 
 ---
-
-## 📄 License
-
-MIT — do whatever you'd like with it.
