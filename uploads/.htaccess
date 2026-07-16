@@ -1,0 +1,10 @@
+# Prevent any script execution inside the uploads directory.
+# Even though filenames are randomly generated and mime-type validated
+# before saving, this is defense-in-depth against upload-based RCE.
+
+<FilesMatch "\.(php|phtml|php\d|phar|pht)$">
+    Require all denied
+</FilesMatch>
+
+Options -ExecCGI
+php_flag engine off

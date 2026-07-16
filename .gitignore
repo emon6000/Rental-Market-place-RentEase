@@ -1,0 +1,59 @@
+# =========================================================
+# Secrets / environment
+# =========================================================
+# includes/db.php contains your real DB credentials once configured.
+# Never commit the real one — commit includes/db.example.php instead
+# (a copy with placeholder values) and .gitignore the real file.
+/includes/db.php
+.env
+.env.local
+.env.*.local
+
+# =========================================================
+# User-uploaded content
+# =========================================================
+# Keep the uploads/ folder itself (and its .htaccess lockdown) in the repo,
+# but never commit the actual uploaded images users add at runtime.
+/uploads/*
+!/uploads/.htaccess
+!/uploads/.gitkeep
+
+# =========================================================
+# Dependencies (if Composer is added later)
+# =========================================================
+/vendor/
+
+# =========================================================
+# OS-generated files
+# =========================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# =========================================================
+# Editor / IDE
+# =========================================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# =========================================================
+# Logs
+# =========================================================
+*.log
+error_log
+
+# =========================================================
+# Archives created during setup/testing
+# =========================================================
+*.zip
+*.tar.gz
